@@ -283,9 +283,7 @@
         "mocha": {
             "diff": "^8.0.3",
             "serialize-javascript": "^7.1.3"
-        },
-        "glob": "^14.0.6",
-        "minimatch": "^11.0.8"
+        }
     },
     "allowScripts": {
         "@playwright/browser-chromium@1.62.1": true,
