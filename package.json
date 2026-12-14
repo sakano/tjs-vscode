@@ -272,7 +272,7 @@
         "@vscode/test-cli": "^0.0.15",
         "@vscode/test-electron": "^3.1.0",
         "@vscode/test-web": "^0.0.81",
-        "@vscode/vsce": "3.9.2",
+        "@vscode/vsce": "4.1.1",
         "esbuild": "0.28.1",
         "eslint": "^10.8.1",
         "globals": "^17.11.0",
